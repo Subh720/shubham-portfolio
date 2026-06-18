@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shubham Sourabh | Data Analyst Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header class="hero">
+
+<img src="photo.jpeg" alt="Profile Photo">
+
+<h1>Shubham Sourabh</h1>
+
+<h3><span id="typing"></span></h3>
+
+<p>B.Tech CSE (2026) | Python | MySQL | Excel | Power BI</p>
+
+<a href="new_resume.pdf" class="btn" download>Download Resume</a>
+
+<a href="https://github.com/Subh720" class="btn">GitHub</a>
+<a href="https://www.linkedin.com/in/shubham-sourabh-jha-a59324261" class="btn" target="_blank">LinkedIn</a>
+
+</header>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+<p>
+Hi, I'm <strong>Shubham Sourabh</strong>, a Computer Science & Engineering graduate with a strong interest in Data Analytics.
+
+I specialize in converting complex datasets into clear, actionable insights using Python, MySQL, Excel, and Power BI. I have developed multiple analytics projects, including BlinkIT Analytics Dashboard, Pizza Sales Analysis Dashboard, Customer Churn Analysis, and Exploratory Data Analysis, where I applied data cleaning, visualization, KPI analysis, and dashboard development techniques.
+
+My technical foundation, combined with a problem-solving mindset, enables me to uncover trends, optimize business performance, and support data-driven decision-making. I am actively seeking opportunities to apply my analytical skills, contribute to impactful projects, and grow as a Data Analyst in a professional environment.
+</p>
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="card">
+<h3>B.Tech CSE</h3>
+<p>Amritsar Group of Colleges, Amritsar</p>
+<p>Passout Year: 2026</p>
+</div>
+
+<div class="card">
+<h3>Class 12th</h3>
+<p>Krishna Public School, Neora Patna</p>
+</div>
+
+<div class="card">
+<h3>Class 10th</h3>
+<p>Kendriya Vidyalaya, NTPC Kahalgaon</p>
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<span>Python</span>
+<span>MySQL</span>
+<span>Power BI</span>
+<span>Excel</span>
+<span>Pandas</span>
+<span>NumPy</span>
+<span>Matplotlib</span>
+<span>DAX</span>
+<span>Power Query</span>
+<span>EDA</span>
+<span>Data Visualization</span>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-grid">
+
+<div class="card">
+<h3>BlinkIT Analytics Dashboard</h3>
+<p>Power BI dashboard with KPI tracking and business insights.</p>
+<a href="https://github.com/Subh720/blinkit-analytics-dashboard" class="btn">View Project</a>
+</div>
+
+<div class="card">
+<h3>Pizza Sales Dashboard</h3>
+<p>Interactive Power BI dashboard analyzing pizza sales trends.</p>
+</div>
+
+<div class="card">
+<h3>Customer Churn Analysis</h3>
+<p>EDA project using Python to identify churn patterns.</p>
+</div>
+
+<div class="card">
+<h3>Exploratory Data Analysis</h3>
+<p>Data cleaning and visualization using Pandas and Matplotlib.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="certifications">
+
+<h2>Certifications</h2>
+
+<div class="card">
+<ul>
+<li>NPTEL Certificate of Appreciation</li>
+<li>Tutedude Data Analytics Course</li>
+<li>Python Complete Course</li>
+<li>ICE Technology Lab Industrial Training</li>
+</ul>
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card">
+
+<p>Email: shubhamsourabh2002@gmail.com</p>
+
+<p>Phone: 7050314517</p>
+
+<p>
+GitHub:
+<a href="https://github.com/Subh720" target="_blank">
+github.com/Subh720
+</a>
+</p>
+
+<p>
+LinkedIn:
+<a href="https://www.linkedin.com/in/shubham-sourabh-jha-a59324261" target="_blank">
+View Profile
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Shubham Sourabh | Data Analyst Portfolio</p>
+</footer>
+
+<script>
+
+const words = [
+"Data Analyst",
+"Power BI Developer",
+"Python Enthusiast",
+"MySQL Developer"
+];
+
+let i=0;
+let j=0;
+let current='';
+let deleting=false;
+
+function type(){
+
+current=words[i];
+
+if(!deleting){
+document.getElementById("typing").innerHTML=
+current.substring(0,j++);
+}else{
+document.getElementById("typing").innerHTML=
+current.substring(0,j--);
+}
+
+if(j===current.length+1){
+deleting=true;
+setTimeout(type,1000);
+return;
+}
+
+if(j===0){
+deleting=false;
+i=(i+1)%words.length;
+}
+
+setTimeout(type,deleting?50:100);
+}
+
+type();
+
+</script>
+
+</body>
+</html>
